@@ -2,7 +2,7 @@
 
 AI Engineer at [Evaneos](https://www.evaneos.com), 15+ years of engineering.
 By day I build tooling for coding agents. By night I make closed hardware
-observable.
+observable, energy consumption at the lowest while preserving comfort; stay tuned.
 
 - 🔥 [**hass-hitachi_yutaki**](https://github.com/alepee/hass-hitachi_yutaki)    
   Home Assistant integration for Hitachi Yutaki and Yutampo heat pumps over
